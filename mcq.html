@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Law MCQ Examination</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>LEGAL LEARNING PORTAL</h1>
+    <p>Online Law Examination</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="constitution.html">Constitution</a>
+    <a href="criminal.html">Criminal Law</a>
+    <a href="caselaws.html">Case Laws</a>
+    <a href="mcq.html">MCQs</a>
+</nav>
+
+<div class="container">
+
+    <h2>Constitutional Law MCQ Test</h2>
+
+    <p>Test your knowledge of the Constitution of India.</p>
+
+    <div class="card">
+
+        <h3 id="question">Question appears here</h3>
+
+        <div id="options"></div>
+
+        <p id="feedback"></p>
+
+        <button id="submitBtn" onclick="checkAnswer()">
+            Submit Answer
+        </button>
+
+        <button id="nextBtn" onclick="nextQuestion()" hidden>
+            Next Question
+        </button>
+
+        <h3 id="score"></h3>
+
+    </div>
+
+    <div id="result"></div>
+
+</div>
+
+<footer>
+    <p>Legal Learning Portal</p>
+    <p>For Educational Purposes</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
+
